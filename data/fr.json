@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "context": [
   [
    "OAT 10 ans",
@@ -28,15 +28,15 @@
    "source": "auto"
   },
   "hy": {
-   "value": 3.54,
-   "prev": 3.37,
-   "date": "2026-11-20",
+   "value": 3.59,
+   "prev": 3.59,
+   "date": "2026-11-27",
    "source": "auto"
   },
   "ciss": {
-   "value": 0.005,
-   "prev": 0.006,
-   "date": "2026-11-13",
+   "value": 0.04,
+   "prev": 0.043,
+   "date": "2026-11-27",
    "source": "auto"
   },
   "gap": {
@@ -100,7 +100,5 @@
    "source": "auto"
   }
  },
- "errors": [
-  "ciss: TimeoutError The read operation timed out"
- ]
+ "errors": []
 }
