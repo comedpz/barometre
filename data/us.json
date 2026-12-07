@@ -1,40 +1,40 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "context": [
   [
    "Taux US 10 ans",
-   "4,85 %"
+   "5,08 %"
   ],
   [
    "Chômage",
-   "4,1 %"
+   "4,0 %"
   ],
   [
    "S&P 500",
-   "7 297"
+   "7 406"
   ],
   [
    "VIX",
-   "23,8"
+   "21,7"
   ]
  ],
  "values": {
   "yc": {
-   "value": 0.59,
-   "prev": 0.51,
-   "date": "2026-11-27",
+   "value": 0.67,
+   "prev": 0.74,
+   "date": "2026-12-04",
    "source": "auto"
   },
   "hy": {
-   "value": 3.68,
-   "prev": 3.77,
-   "date": "2026-11-27",
+   "value": 3.55,
+   "prev": 3.48,
+   "date": "2026-12-04",
    "source": "auto"
   },
   "nfci": {
-   "value": -0.444,
-   "prev": -0.45,
-   "date": "2026-11-20",
+   "value": -0.407,
+   "prev": -0.42,
+   "date": "2026-11-27",
    "source": "auto"
   },
   "cape": {
@@ -44,21 +44,21 @@
    "source": "auto"
   },
   "gap": {
-   "value": -11.3,
-   "prev": -11.6,
-   "date": "2026-Q1",
+   "value": -9.4,
+   "prev": -9.6,
+   "date": "2026-Q2",
    "source": "auto"
   },
   "sahm": {
-   "value": 0.0,
+   "value": -0.03,
    "prev": 0.0,
-   "date": "2026-10-01",
+   "date": "2026-11-01",
    "source": "auto"
   },
   "claims": {
-   "value": 196.0,
-   "prev": 197.5,
-   "date": "2026-11-21",
+   "value": 194.0,
+   "prev": 196.5,
+   "date": "2026-11-28",
    "source": "auto"
   },
   "ism": {
@@ -86,9 +86,9 @@
    "source": "auto"
   },
   "cu": {
-   "value": 44.8,
-   "prev": 48.2,
-   "date": "2026-09",
+   "value": 35.1,
+   "prev": 44.8,
+   "date": "2026-10",
    "source": "auto"
   },
   "cfnai": {
