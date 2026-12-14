@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "context": [
   [
    "Taux US 10 ans",
-   "5,08 %"
+   "4,88 %"
   ],
   [
    "Chômage",
@@ -11,30 +11,30 @@
   ],
   [
    "S&P 500",
-   "7 406"
+   "7 066"
   ],
   [
    "VIX",
-   "21,7"
+   "23,2"
   ]
  ],
  "values": {
   "yc": {
-   "value": 0.67,
-   "prev": 0.74,
-   "date": "2026-12-04",
+   "value": 0.47,
+   "prev": 0.51,
+   "date": "2026-12-14",
    "source": "auto"
   },
   "hy": {
-   "value": 3.55,
-   "prev": 3.48,
-   "date": "2026-12-04",
+   "value": 3.8,
+   "prev": 3.76,
+   "date": "2026-12-11",
    "source": "auto"
   },
   "nfci": {
-   "value": -0.407,
-   "prev": -0.42,
-   "date": "2026-11-27",
+   "value": -0.422,
+   "prev": -0.423,
+   "date": "2026-12-04",
    "source": "auto"
   },
   "cape": {
@@ -56,9 +56,9 @@
    "source": "auto"
   },
   "claims": {
-   "value": 194.0,
-   "prev": 196.5,
-   "date": "2026-11-28",
+   "value": 191.75,
+   "prev": 194.0,
+   "date": "2026-12-05",
    "source": "auto"
   },
   "ism": {
@@ -80,9 +80,9 @@
    "source": "auto"
   },
   "cass": {
-   "value": 5.9,
-   "prev": 1.9,
-   "date": "2026-10",
+   "value": 6.9,
+   "prev": 5.9,
+   "date": "2026-11",
    "source": "auto"
   },
   "cu": {
